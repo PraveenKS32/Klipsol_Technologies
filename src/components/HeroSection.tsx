@@ -9,7 +9,7 @@ export const HeroSection: React.FC = () => {
     >
       {/* Background office collaboration & analytics monitor photograph */}
       <img
-        src="/images/hero-collaboration.jpg"
+        src={`${import.meta.env.BASE_URL}images/hero-collaboration.jpg`}
         alt="Klipsol Technologies engineers collaborating around a cloud analytics dashboard"
         className="absolute inset-0 w-full h-full object-cover object-right md:object-[78%_center]"
       />

@@ -122,7 +122,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ selectedService 
             </h2>
             <p className="text-base text-[#64748B] leading-relaxed mb-8">
               <img
-                  src="/images/my-photo.jpg"
+                  src={`${import.meta.env.BASE_URL}images/my-photo.jpg`}
                   alt="Klipsol Technologies Contact"
                   className="w-44 h-44 rounded-full object-cover border-2 border-[#0284C7] shrink-0"
                 />
